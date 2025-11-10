@@ -38,6 +38,5 @@ This API currently documents two core endpoints:
   "title": "My New Note",
   "content": "# My New Note\n\nThis is the content.",
   "tags": ["example", "api"],
-  "folder": "Projects/2025
-"
+  "folder": "Projects/2025"
 }
