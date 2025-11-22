@@ -53,7 +53,8 @@ As you create more notes and links, Obsidian builds a graph database of connecti
 
 Obsidian also tracks backlinks automatically. If Note A links to Note B, when you're viewing Note B, you'll see that Note A links to it. This bi-directional linking creates a web of knowledge where you can traverse connections in any direction.
 
-![Obsidian Graph View](https://via.placeholder.com/800x400?text=Obsidian+Graph+View+Diagram)
+![Obsidian Graph View](https://github.com/giermarjores/obsidian-documentation/blob/main/Obsidian's%20Graph%20View.jpg)
+
 *Figure 1: Example of Obsidian's Graph View showing interconnected notes*
 
 ## Related Topics
