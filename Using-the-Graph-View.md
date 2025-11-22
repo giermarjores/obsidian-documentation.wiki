@@ -18,9 +18,6 @@ The Global Graph shows every note in your vault and how they connect.
 
 You will see a visualization where each dot (node) is a note and each line (edge) is a link.
 
-![Global Graph View](https://via.placeholder.com/800x400?text=Global+Graph+View+of+an+Entire+Vault)
-*Figure 1: The Global Graph View showing all notes and their connections.*
-
 ### Step 2: Open the Local Graph View
 
 The Local Graph is more focused, showing only the current note and its direct connections.
@@ -50,9 +47,6 @@ Filters allow you to highlight or hide nodes based on certain criteria.
     -   **Text**: Enter any text to find notes containing that word.
     -   **Attachments**: Toggle to show or hide attachments like images.
     -   **Orphans**: Toggle to show or hide notes that have no links.
-
-![Graph Filters](https://via.placeholder.com/800x400?text=Graph+View+Filter+Options)
-*Figure 2: The filter panel helps you isolate specific information in your graph.*
 
 ### Step 5: Create Groups for Color-Coding
 
