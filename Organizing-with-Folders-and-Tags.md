@@ -16,9 +16,6 @@ Folders are ideal for creating a rigid, hierarchical structure for your notes, s
 1.  In the File Explorer (left sidebar), click the **"New folder"** icon.
 2.  A new folder will appear. Type a name for it (e.g., "Projects," "Meeting Notes") and press `Enter`.
 
-![New Folder Icon](https://via.placeholder.com/800x400?text=Location+of+the+New+Folder+Icon)
-*Figure 1: The "New folder" icon in the File Explorer.*
-
 ### Step 2: Move Notes into Folders
 
 1.  **Drag and Drop**: Click and hold a note in the File Explorer, drag it over the desired folder, and release.
@@ -48,9 +45,6 @@ The Tag Pane shows all tags used in your vault and how many notes use each tag.
 2.  Open the right sidebar.
 3.  Click the **"Tags"** tab (it may be hidden behind the Backlinks tab).
 4.  You will see a list of all your tags. Click any tag to see a list of all notes containing that tag in the search panel.
-
-![Tag Pane](https://via.placeholder.com/800x400?text=The+Tag+Pane+in+the+Right+Sidebar)
-*Figure 2: The Tag Pane provides a quick overview of all tags in your vault.*
 
 ### Step 5: Search Using Folders and Tags
 
