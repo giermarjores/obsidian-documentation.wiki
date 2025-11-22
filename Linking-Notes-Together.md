@@ -72,9 +72,6 @@ Backlinks are the cornerstone of bi-directional linking. They show you which not
 3.  Click on the **"Backlinks"** tab.
 4.  Here, you'll see a list of "Linked mentions" (notes that directly link here) and "Unlinked mentions" (notes that mention this note's name but don't link to it).
 
-![Backlinks Panel](https://via.placeholder.com/800x400?text=Backlinks+Panel+Display)
-*Figure 2: The Backlinks panel reveals all incoming connections to a note.*
-
 ## Verification
 -   You can create a clickable link between two notes.
 -   Clicking a link to a non-existent note creates that note.
