@@ -21,7 +21,8 @@ This guide will walk you through downloading and installing Obsidian on your com
    - **macOS**: Download the `.dmg` file
    - **Linux**: Choose between `.AppImage`, `.deb`, or `.snap`
 
-![Obsidian Download Page](https://via.placeholder.com/800x400?text=Obsidian+Download+Page+Screenshot)
+![Obsidian Download Page](https://github.com/giermarjores/obsidian-documentation/blob/main/Download%20Page.jpg)
+
 *Figure 1: Obsidian download page with platform options*
 
 > **💡 Tip**: Obsidian is completely free for personal use. You only need to pay for commercial use or optional sync services.
