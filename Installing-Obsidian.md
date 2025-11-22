@@ -49,9 +49,6 @@ This guide will walk you through downloading and installing Obsidian on your com
 6. If prompted with a security warning, click **"Open"**
 7. You may need to right-click the app and select **"Open"** the first time
 
-![macOS Installation](https://via.placeholder.com/800x400?text=macOS+Installation+Drag+to+Applications)
-*Figure 2: Dragging Obsidian to Applications folder on macOS*
-
 ### Step 2: Install Obsidian on Linux
 
 **For AppImage:**
@@ -81,9 +78,6 @@ When you launch Obsidian for the first time, you'll see the vault selection scre
 4. Select a location on your computer (Documents folder is recommended)
 5. Click **"Create"**
 
-![Vault Creation Screen](https://via.placeholder.com/800x400?text=Vault+Creation+Interface)
-*Figure 3: Vault creation dialog in Obsidian*
-
 > **💡 Tip**: A vault is simply a folder on your computer. Choose a location that's regularly backed up (like a folder synced with cloud storage).
 
 ### Step 4: Complete Initial Setup
@@ -104,9 +98,6 @@ When you launch Obsidian for the first time, you'll see the vault selection scre
    - **Editor**: Enable "Readable line length" for better reading experience
    - **Files & Links**: Set default location for new notes
 3. Click the **X** to close settings when done
-
-![Settings Interface](https://via.placeholder.com/800x400?text=Obsidian+Settings+Interface)
-*Figure 4: Basic settings configuration screen*
 
 > **💡 Tip**: You can always change these settings later. Don't worry about getting everything perfect on the first try.
 
