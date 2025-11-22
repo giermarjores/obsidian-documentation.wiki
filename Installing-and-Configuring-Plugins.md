@@ -29,9 +29,6 @@ Once Safe Mode is off, you can browse the official plugin marketplace from withi
 3.  You can use the search bar to find plugins by name or functionality (e.g., "Calendar", "Kanban", "Checklist").
 4.  Click on any plugin to read its description, see its popularity, and view its GitHub repository for more details.
 
-![Community Plugins Browser](https://via.placeholder.com/800x400?text=Obsidian+Community+Plugins+Browser)
-*Figure 1: Browsing for new plugins within Obsidian.*
-
 ### Step 3: Install a Plugin
 
 Let's install the popular "Calendar" plugin as an example.
@@ -49,9 +46,6 @@ Installing a plugin does not automatically activate it.
 2.  You will be back on the "Community plugins" settings page.
 3.  You will see "Calendar" listed under "Installed plugins".
 4.  Click the toggle switch next to "Calendar" to enable it.
-
-![Enabling a Plugin](https://via.placeholder.com/800x400?text=Toggling+a+Plugin+On)
-*Figure 2: Newly installed plugins must be enabled before they can be used.*
 
 ### Step 5: Configure Plugin Settings
 
